@@ -1,0 +1,274 @@
+<section class="py-12 border-b border-light-outline-variant bg-light-surface" id="publications">
+ <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-gutter-xl">
+  <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+   <div class="flex flex-col gap-gutter-sm">
+    <span class="font-label text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">
+     Scholarly Archive
+    </span>
+    <h2 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">
+     Selected Publications, Patents &amp; Honors
+    </h2>
+   </div>
+   <div class="w-full md:w-80">
+    <label class="sr-only" for="pub-search">
+     Filter scholarly archive
+    </label>
+    <div class="relative flex items-center">
+     <span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none">
+      search
+     </span>
+     <input class="w-full pl-10 pr-4 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary" id="pub-search" oninput="filterArchive(this.value)" placeholder="Filter by keyword, year, or index..." type="search"/>
+    </div>
+   </div>
+  </div>
+  <!-- COMPONENT: tabs-horizontal -->
+  <div class="w-full flex flex-col gap-gutter-lg" data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+   <div aria-label="Scholarly output categories" class="flex flex-wrap items-center gap-gutter-lg border-b border-light-outline-variant" role="tablist">
+    <button aria-controls="panel-journals" aria-selected="true" class="tab-btn pb-gutter-md border-b-2 border-light-secondary text-light-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary" id="tab-journals" onclick="switchTab('journals')" role="tab" tabindex="0">
+     <span class="font-label text-label-lg" data-design-text-token="label-lg">
+      Journal Publications (151+)
+     </span>
+    </button>
+    <button aria-controls="panel-books" aria-selected="false" class="tab-btn pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary" id="tab-books" onclick="switchTab('books')" role="tab" tabindex="-1">
+     <span class="font-label text-label-lg" data-design-text-token="label-lg">
+      Books &amp; Chapters (18)
+     </span>
+    </button>
+    <button aria-controls="panel-patents" aria-selected="false" class="tab-btn pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary" id="tab-patents" onclick="switchTab('patents')" role="tab" tabindex="-1">
+     <span class="font-label text-label-lg" data-design-text-token="label-lg">
+      Patents &amp; Innovations (9)
+     </span>
+    </button>
+    <button aria-controls="panel-awards" aria-selected="false" class="tab-btn pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary" id="tab-awards" onclick="switchTab('awards')" role="tab" tabindex="-1">
+     <span class="font-label text-label-lg" data-design-text-token="label-lg">
+      Awards &amp; Fellowships (26+)
+     </span>
+    </button>
+   </div>
+   <!-- Panel 1: Journals -->
+   <div aria-labelledby="tab-journals" class="tab-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-lg" id="panel-journals" role="tabpanel" tabindex="0">
+    <article class="archive-item rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-md" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+     <div class="flex flex-col gap-gutter-sm">
+      <header class="flex items-center justify-between gap-gutter-sm">
+       <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">
+        SCI · OPTIK / ELSEVIER
+       </span>
+       <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">
+        2024
+       </span>
+      </header>
+      <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">
+       Hybrid Optical Amplifier Performance in High-Capacity DWDM Dispersion-Compensated Links
+      </h3>
+      <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+       Evaluates Raman-EDFA hybrid gain flatness and Q-factor stability across 64-channel 100 Gbps long-haul optical architectures.
+      </p>
+     </div>
+     <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+      <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+       DOI: 10.1016/j.ijleo.2024.171
+      </span>
+      <button class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change" onclick="toggleAbstract(this)" type="button">
+       <span data-design-text-token="label-lg">
+        Cite Paper
+       </span>
+       <span aria-hidden="true" class="material-symbols-outlined text-title-md">
+        content_copy
+       </span>
+      </button>
+     </footer>
+    </article>
+    <article class="archive-item rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-md" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+     <div class="flex flex-col gap-gutter-sm">
+      <header class="flex items-center justify-between gap-gutter-sm">
+       <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">
+        IEEE PHOTONICS
+       </span>
+       <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">
+        2023
+       </span>
+      </header>
+      <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">
+       Mitigation of Atmospheric Turbulence in Broadband Free-Space Optical Wireless Networks
+      </h3>
+      <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+       Investigates spatial diversity and adaptive modulation schemes under fog and scintillation regimes for last-mile broadband links.
+      </p>
+     </div>
+     <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+      <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+       Scopus / IEEE Xplore
+      </span>
+      <button class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change" onclick="toggleAbstract(this)" type="button">
+       <span data-design-text-token="label-lg">
+        Cite Paper
+       </span>
+       <span aria-hidden="true" class="material-symbols-outlined text-title-md">
+        content_copy
+       </span>
+      </button>
+     </footer>
+    </article>
+    <article class="archive-item rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-md" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+     <div class="flex flex-col gap-gutter-sm">
+      <header class="flex items-center justify-between gap-gutter-sm">
+       <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">
+        SCI · JOURNAL OF OPTICAL COMM.
+       </span>
+       <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">
+        2022
+       </span>
+      </header>
+      <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">
+       Symmetric &amp; Asymmetric Dispersion Compensation Using Chirped Fiber Bragg Gratings
+      </h3>
+      <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+       Benchmarks pre-, post-, and symmetrical dispersion compensation topologies at 40 Gbps across single-mode fiber spans.
+      </p>
+     </div>
+     <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+      <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+       De Gruyter · SCI Indexed
+      </span>
+      <button class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change" onclick="toggleAbstract(this)" type="button">
+       <span data-design-text-token="label-lg">
+        Cite Paper
+       </span>
+       <span aria-hidden="true" class="material-symbols-outlined text-title-md">
+        content_copy
+       </span>
+      </button>
+     </footer>
+    </article>
+    <article class="archive-item rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-md" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+     <div class="flex flex-col gap-gutter-sm">
+      <header class="flex items-center justify-between gap-gutter-sm">
+       <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">
+        SCOPUS · WIRELESS PERS. COMM.
+       </span>
+       <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">
+        2021
+       </span>
+      </header>
+      <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">
+       Radio-over-Fiber Fronthaul Architectures for Next-Generation 5G Wireless Access
+      </h3>
+      <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+       Demonstrates low-latency millimeter-wave signal transport over standard optical fiber with minimal bit-error degradation.
+      </p>
+     </div>
+     <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+      <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+       Springer · Peer-Reviewed
+      </span>
+      <button class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change" onclick="toggleAbstract(this)" type="button">
+       <span data-design-text-token="label-lg">
+        Cite Paper
+       </span>
+       <span aria-hidden="true" class="material-symbols-outlined text-title-md">
+        content_copy
+       </span>
+      </button>
+     </footer>
+    </article>
+   </div>
+   <!-- Panel 2: Books & Chapters -->
+   <div aria-labelledby="tab-books" class="tab-panel hidden grid grid-cols-1 md:grid-cols-3 gap-gutter-lg" id="panel-books" role="tabpanel" tabindex="0">
+    <article class="archive-item rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm">
+     <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">
+      TEXTBOOK · ENGINEERING
+     </span>
+     <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">
+      Optical Fiber Communication &amp; Networks
+     </h3>
+     <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+      Comprehensive graduate text covering waveguiding, dispersion, optical amplification, and WDM link budgeting.
+     </p>
+    </article>
+    <article class="archive-item rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm">
+     <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">
+      EDITED VOLUME
+     </span>
+     <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">
+      Advances in Broadband Wireless &amp; Photonics
+     </h3>
+     <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+      Curated proceedings and invited chapters on high-speed optical wireless convergence and dispersion control.
+     </p>
+    </article>
+    <article class="archive-item rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm">
+     <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">
+      MONOGRAPH CHAPTER
+     </span>
+     <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">
+      Higher Education Governance in Digital India
+     </h3>
+     <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+      Policy analysis on multidisciplinary university ecosystems, skill integration, and research accreditation.
+     </p>
+    </article>
+   </div>
+   <!-- Panel 3: Patents -->
+   <div aria-labelledby="tab-patents" class="tab-panel hidden grid grid-cols-1 md:grid-cols-3 gap-gutter-lg" id="panel-patents" role="tabpanel" tabindex="0">
+    <article class="archive-item rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm">
+     <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">
+      PATENT GRANTED · INDIA
+     </span>
+     <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">
+      Adaptive Dispersion Compensator for Optical Links
+     </h3>
+     <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+      Hardware-assisted dynamic dispersion tuning module for multi-channel optical fiber communication systems.
+     </p>
+    </article>
+    <article class="archive-item rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm">
+     <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">
+      PATENT PUBLISHED
+     </span>
+     <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">
+      Hybrid FSO/RF Failover Transceiver Architecture
+     </h3>
+     <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+      Weather-resilient optical wireless transceiver with automated RF fallback for rural broadband connectivity.
+     </p>
+    </article>
+    <article class="archive-item rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm">
+     <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">
+      PATENT GRANTED · DESIGN
+     </span>
+     <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">
+      Smart Campus Energy &amp; Telemetry Node
+     </h3>
+     <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+      Low-power IoT telemetry gateway deployed for real-time academic campus environmental monitoring.
+     </p>
+    </article>
+   </div>
+   <!-- Panel 4: Awards -->
+   <div aria-labelledby="tab-awards" class="tab-panel hidden grid grid-cols-1 md:grid-cols-2 gap-gutter-lg" id="panel-awards" role="tabpanel" tabindex="0">
+    <article class="archive-item rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm">
+     <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">
+      NATIONAL RECOGNITION
+     </span>
+     <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">
+      Distinguished Academic Leadership &amp; Vice-Chancellor Honors
+     </h3>
+     <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+      Recognized nationally for institutional quality assurance, research output growth, and student mentorship across 26+ awards and fellowships.
+     </p>
+    </article>
+    <article class="archive-item rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm">
+     <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">
+      PROFESSIONAL FELLOWSHIPS
+     </span>
+     <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">
+      Senior Member IEEE &amp; Fellow IETE
+     </h3>
+     <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+      Active editorial board member, conference keynote chair, and peer reviewer for international photonics and electronics societies.
+     </p>
+    </article>
+   </div>
+  </div>
+ </div>
+</section>
